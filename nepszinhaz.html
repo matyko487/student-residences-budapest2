@@ -1,8 +1,4 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
-
-<!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -14,8 +10,10 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="style.css" rel="stylesheet"/>
-</head>
-
+<style>
+#rooms .room-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px} #rooms .room-card{background:#fff;color:#243247;border:1px solid #e1e6ed;border-radius:16px;overflow:hidden;box-shadow:0 5px 20px #0000000d} #rooms .room-body{padding:22px} #rooms .room-photo{display:grid;place-items:center;min-height:160px;background:#edf1f6;color:#526174;text-align:center;padding:16px} #rooms .room-status{display:inline-block;padding:6px 12px;border-radius:20px;background:#e8edf2;color:#39495b;font-weight:600;font-size:13px;margin:10px 0} #rooms .room-status[data-free="2"]{background:#dcfce7;color:#166534} #rooms .room-status[data-free="1"]{background:#fef3c7;color:#92400e} #rooms .room-status[data-free="0"]{background:#fee2e2;color:#991b1b} #rooms .room-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px} #rooms .room-gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px} #rooms .room-price{font-weight:600;margin-top:12px} #rooms .room-intro{text-align:center;margin-bottom:24px}
+</style>
+<style>#rooms .room-gallery{padding:10px 10px 0} #rooms .room-gallery a{display:block;min-width:0} #rooms .room-gallery img{height:190px;display:block;cursor:zoom-in}</style></head>
 <body><a aria-label="Chat on WhatsApp" class="whatsapp" href="https://wa.me/36705027030" target="_blank">
 <svg fill="white" height="32" viewbox="0 0 32 32" width="32" xmlns="http://www.w3.org/2000/svg">
 <path d="M19.11 17.23c-.29-.14-1.72-.85-1.99-.95-.27-.1-.47-.14-.67.14-.2.29-.77.95-.95 1.15-.17.2-.35.22-.64.07-.29-.14-1.23-.45-2.35-1.44-.87-.77-1.46-1.72-1.63-2.01-.17-.29-.02-.45.13-.59.13-.13.29-.35.44-.52.14-.17.19-.29.29-.48.1-.2.05-.36-.02-.5-.07-.14-.67-1.61-.92-2.2-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.79.36-.27.29-1.04 1.01-1.04 2.46 0 1.44 1.06 2.84 1.2 3.04.14.2 2.08 3.18 5.04 4.46.7.3 1.25.48 1.68.61.71.22 1.36.19 1.88.12.57-.09 1.72-.7 1.97-1.38.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.56-.34z"></path>
@@ -57,9 +55,9 @@ Népszínház utca 36
 Modern student accommodation in the heart of Budapest.
 
 </p>
-<a class="btn" data-en="View Gallery" data-hu="Galéria megtekintése" href="#gallery">
+<a class="btn" data-en="View Rooms" data-hu="Szobák megtekintése" href="#rooms">
 
-View Gallery
+View Rooms
 
 </a>
 </div>
@@ -75,6 +73,53 @@ About the Apartment
 <p data-en="This apartment is located in the centre of Budapest, close to public transport, universities, supermarkets and restaurants. It is fully furnished and ideal for international students." data-hu="Ez az apartman Budapest központjában található, közel a tömegközlekedéshez, egyetemekhez, szupermarketekhez és éttermekhez. Teljesen berendezett, és ideális nemzetközi diákok számára." style="text-align:center;max-width:900px;margin:auto;">This apartment is located in the centre of Budapest, close to public transport, universities, supermarkets and restaurants. It is fully furnished and ideal for international students.</p>
 </div>
 </section>
+<!-- ROOMS: change each status using the examples below. -->
+<section id="rooms"><div class="container">
+<h2 class="section-title" data-en="Our Rooms" data-hu="Szobáink">Our Rooms</h2>
+<p class="room-intro" data-en="4 twin rooms · 8 beds in total" data-hu="4 kétágyas szoba · összesen 8 férőhely">4 twin rooms · 8 beds in total</p>
+<div class="room-grid">
+<!-- Status examples: data-free="2" data-en="2 beds available" data-hu="2 szabad férőhely"; data-free="1" data-en="1 bed available" data-hu="1 szabad férőhely"; data-free="0" data-en="FULLY BOOKED" data-hu="TELJESEN FOGLALT". Also update the visible text. -->
+<article class="room-card" id="room-1">
+<div class="room-gallery"><a href="images/nepszinhaz/rooms/room-1-1.jpg" rel="noopener" target="_blank"><img alt="Room 1 / 1. szoba – 1" loading="lazy" src="images/nepszinhaz/rooms/room-1-1.jpg"/></a><a href="images/nepszinhaz/rooms/room-1-2.jpg" rel="noopener" target="_blank"><img alt="Room 1 / 1. szoba – 2" loading="lazy" src="images/nepszinhaz/rooms/room-1-2.jpg"/></a></div>
+
+<div class="room-body">
+<h3 data-en="Room 1" data-hu="1. szoba">Room 1</h3>
+<p data-en="Twin room · 2 beds" data-hu="Kétágyas szoba · 2 férőhely">Twin room · 2 beds</p>
+<span class="room-status" data-en="Enquire for availability" data-free="unknown" data-hu="Érdeklődj a foglaltságról">Enquire for availability</span>
+<p class="room-price">95 000 Ft <span data-en="/ person / month + utilities" data-hu="/ fő / hó + rezsi">/ person / month + utilities</span></p>
+<a class="btn" data-en="Enquire about this room" data-hu="Érdeklődés a szobáról" href="https://wa.me/36705027030?text=Hello%2C%20I%20am%20interested%20in%20Room%201%20at%20Nepszinhaz%20utca%2036." rel="noopener noreferrer" target="_blank">Enquire about this room</a>
+</div></article>
+<article class="room-card" id="room-2">
+<div class="room-gallery"><a href="images/nepszinhaz/rooms/room-2-1.jpg" rel="noopener" target="_blank"><img alt="Room 2 / 2. szoba – 1" loading="lazy" src="images/nepszinhaz/rooms/room-2-1.jpg"/></a><a href="images/nepszinhaz/rooms/room-2-2.jpg" rel="noopener" target="_blank"><img alt="Room 2 / 2. szoba – 2" loading="lazy" src="images/nepszinhaz/rooms/room-2-2.jpg"/></a></div>
+
+<div class="room-body">
+<h3 data-en="Room 2" data-hu="2. szoba">Room 2</h3>
+<p data-en="Twin room · 2 beds" data-hu="Kétágyas szoba · 2 férőhely">Twin room · 2 beds</p>
+<span class="room-status" data-en="Enquire for availability" data-free="unknown" data-hu="Érdeklődj a foglaltságról">Enquire for availability</span>
+<p class="room-price">95 000 Ft <span data-en="/ person / month + utilities" data-hu="/ fő / hó + rezsi">/ person / month + utilities</span></p>
+<a class="btn" data-en="Enquire about this room" data-hu="Érdeklődés a szobáról" href="https://wa.me/36705027030?text=Hello%2C%20I%20am%20interested%20in%20Room%202%20at%20Nepszinhaz%20utca%2036." rel="noopener noreferrer" target="_blank">Enquire about this room</a>
+</div></article>
+<article class="room-card" id="room-3">
+<div class="room-gallery"><a href="images/nepszinhaz/rooms/room-3-1.jpg" rel="noopener" target="_blank"><img alt="Room 3 / 3. szoba – 1" loading="lazy" src="images/nepszinhaz/rooms/room-3-1.jpg"/></a><a href="images/nepszinhaz/rooms/room-3-2.jpg" rel="noopener" target="_blank"><img alt="Room 3 / 3. szoba – 2" loading="lazy" src="images/nepszinhaz/rooms/room-3-2.jpg"/></a></div>
+
+<div class="room-body">
+<h3 data-en="Room 3" data-hu="3. szoba">Room 3</h3>
+<p data-en="Twin room · 2 beds" data-hu="Kétágyas szoba · 2 férőhely">Twin room · 2 beds</p>
+<span class="room-status" data-en="Enquire for availability" data-free="unknown" data-hu="Érdeklődj a foglaltságról">Enquire for availability</span>
+<p class="room-price">95 000 Ft <span data-en="/ person / month + utilities" data-hu="/ fő / hó + rezsi">/ person / month + utilities</span></p>
+<a class="btn" data-en="Enquire about this room" data-hu="Érdeklődés a szobáról" href="https://wa.me/36705027030?text=Hello%2C%20I%20am%20interested%20in%20Room%203%20at%20Nepszinhaz%20utca%2036." rel="noopener noreferrer" target="_blank">Enquire about this room</a>
+</div></article>
+<article class="room-card" id="room-4">
+<div class="room-gallery" style="grid-template-columns:1fr"><a href="images/nepszinhaz/rooms/room-4-1.jpg" rel="noopener" target="_blank"><img alt="Room 4 / 4. szoba – 1" loading="lazy" src="images/nepszinhaz/rooms/room-4-1.jpg"/></a></div>
+
+<div class="room-body">
+<h3 data-en="Room 4" data-hu="4. szoba">Room 4</h3>
+<p data-en="Twin room · 2 beds" data-hu="Kétágyas szoba · 2 férőhely">Twin room · 2 beds</p>
+<span class="room-status" data-en="Enquire for availability" data-free="unknown" data-hu="Érdeklődj a foglaltságról">Enquire for availability</span>
+<p class="room-price">95 000 Ft <span data-en="/ person / month + utilities" data-hu="/ fő / hó + rezsi">/ person / month + utilities</span></p>
+<a class="btn" data-en="Enquire about this room" data-hu="Érdeklődés a szobáról" href="https://wa.me/36705027030?text=Hello%2C%20I%20am%20interested%20in%20Room%204%20at%20Nepszinhaz%20utca%2036." rel="noopener noreferrer" target="_blank">Enquire about this room</a>
+</div></article>
+</div></div></section>
 <!-- ================= GALLERY ================= -->
 <section id="gallery">
 <div class="container">
@@ -96,8 +141,6 @@ About the Apartment
 <img alt="Apartment" src="images/nepszinhaz/IMG_0369.PNG"/>
 <img alt="Apartment" src="images/nepszinhaz/IMG_0370.PNG"/>
 <img alt="Apartment" src="images/nepszinhaz/IMG_0371.PNG"/>
-<img alt="Apartment" src="images/nepszinhaz/73.PNG"/>
-<img alt="Apartment" src="images/nepszinhaz/774be317-983d-499b-a9bb-0f8be5695415.png"/>
 </div>
 </div>
 </section>
@@ -136,11 +179,6 @@ Prices
 <article class="card">
 <h3 data-en="2 Bed Room" data-hu="2 ágyas szoba">2 Bed Room</h3>
 <h2>95 000 Ft</h2>
-<p data-en="per person / month" data-hu="személyenként / hónap">per person / month</p>
-</article>
-<article class="card">
-<h3 data-en="3 Bed Room" data-hu="3 ágyas szoba">3 Bed Room</h3>
-<h2>80 000 Ft</h2>
 <p data-en="per person / month" data-hu="személyenként / hónap">per person / month</p>
 </article>
 <article class="card">
