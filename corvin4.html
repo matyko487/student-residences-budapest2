@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Corvin köz 4 | Student Residences Budapest</title>
+<meta content="Student accommodation at Corvin köz 4, Budapest." name="description"/>
+<link href="logo.png" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<style>
+#rooms .room-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px} #rooms .room-card{background:#fff;color:#243247;border:1px solid #e1e6ed;border-radius:16px;overflow:hidden;box-shadow:0 5px 20px #0000000d} #rooms .room-body{padding:22px} #rooms .room-photo{display:grid;place-items:center;min-height:160px;background:#edf1f6;color:#526174;text-align:center;padding:16px} #rooms .room-status{display:inline-block;padding:6px 12px;border-radius:20px;background:#e8edf2;color:#39495b;font-weight:600;font-size:13px;margin:10px 0} #rooms .room-status[data-free="2"]{background:#dcfce7;color:#166534} #rooms .room-status[data-free="1"]{background:#fef3c7;color:#92400e} #rooms .room-status[data-free="0"]{background:#fee2e2;color:#991b1b} #rooms .room-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px} #rooms .room-gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px} #rooms .room-price{font-weight:600;margin-top:12px} #rooms .room-intro{text-align:center;margin-bottom:24px}
+</style>
+<style>#rooms .room-gallery{padding:10px 10px 0} #rooms .room-gallery a{display:block;min-width:0} #rooms .room-gallery img{height:190px;display:block;cursor:zoom-in}</style>
+<style>
+#rooms .room-card{display:flex;flex-direction:column}
+#rooms .room-body{display:flex;flex-direction:column;flex:1;gap:12px;min-width:0}
+#rooms .room-body h3,#rooms .room-body p{margin:0}
+#rooms .room-status{display:block;text-align:center;padding:15px 8px;border-radius:10px;font-size:16px;font-weight:700;margin:0;line-height:1.4}
+#rooms .room-status[data-free="1"],#rooms .room-status[data-free="2"]{background:#dcfce7;color:#166534}
+#rooms .room-price{margin-top:auto!important;padding-top:8px;line-height:1.5}
+#rooms .room-inquiry,#rooms .room-unavailable{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:56px;padding:12px 10px;border-radius:10px;text-align:center;font-size:15px;font-weight:700;line-height:1.4;text-decoration:none;background:#166534;color:white;white-space:normal;overflow-wrap:anywhere}
+#rooms .room-inquiry:hover{background:#14532d;color:white}
+#rooms .room-inquiry:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+#rooms .room-unavailable{background:#e5e7eb;color:#475569}
+#rooms .room-inquiry[hidden],#rooms .room-unavailable[hidden]{display:none}
+#rooms .room-card:has(.room-status[data-free="unknown"]) .room-inquiry{background:#2055a0}
+</style>
+<style>#rooms .room-status[data-free="3"]{background:#dcfce7;color:#166534}</style></head>
+<body><a aria-label="Chat on WhatsApp" class="whatsapp" href="https://wa.me/36705027030" target="_blank">
+<svg fill="white" height="32" viewbox="0 0 32 32" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.11 17.23c-.29-.14-1.72-.85-1.99-.95-.27-.1-.47-.14-.67.14-.2.29-.77.95-.95 1.15-.17.2-.35.22-.64.07-.29-.14-1.23-.45-2.35-1.44-.87-.77-1.46-1.72-1.63-2.01-.17-.29-.02-.45.13-.59.13-.13.29-.35.44-.52.14-.17.19-.29.29-.48.1-.2.05-.36-.02-.5-.07-.14-.67-1.61-.92-2.2-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.79.36-.27.29-1.04 1.01-1.04 2.46 0 1.44 1.06 2.84 1.2 3.04.14.2 2.08 3.18 5.04 4.46.7.3 1.25.48 1.68.61.71.22 1.36.19 1.88.12.57-.09 1.72-.7 1.97-1.38.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.56-.34z"></path>
+<path d="M16.01 3C8.82 3 3 8.82 3 16c0 2.53.74 4.99 2.13 7.1L3 29l6.1-2.09A12.9 12.9 0 0016.01 29C23.18 29 29 23.18 29 16S23.18 3 16.01 3zm0 23.5c-2.08 0-4.1-.56-5.86-1.62l-.42-.25-3.62 1.24 1.21-3.53-.27-.44A10.43 10.43 0 015.5 16C5.5 10.2 10.2 5.5 16.01 5.5S26.5 10.2 26.5 16s-4.7 10.5-10.49 10.5z"></path>
+</svg>
+</a>
+<header class="header">
+<div class="container">
+<a class="logo" href="index.html">
+<img alt="Student Residences Budapest" src="logo.png"/>
+</a>
+<nav>
+<ul>
+<li><a data-en="Home" data-hu="Kezdőlap" href="index.html">Home</a></li>
+<li><a data-en="Apartments" data-hu="Apartmanok" href="index.html#apartments">Apartments</a></li>
+<li><a data-en="Prices" data-hu="Árak" href="index.html#prices">Prices</a></li>
+<li><a data-en="Contact" data-hu="Kapcsolat" href="index.html#contact">Contact</a></li>
+<li class="language-switch"><button class="language-btn active" id="lang-en" type="button">EN</button><span>|</span><button class="language-btn" id="lang-hu" type="button">HU</button></li></ul>
+</nav>
+</div>
+</header>
+<!-- HERO -->
+<section class="hero" style="background:linear-gradient(120deg,#142a46,#2055a0);background-size:cover;background-position:center;">
+<div class="hero-content">
+<h1>Corvin köz 4.</h1>
+<p data-en="Student accommodation in Budapest" data-hu="Diákszállás Budapesten">Student accommodation in Budapest</p>
+<a class="btn" data-en="View Rooms" data-hu="Szobák megtekintése" href="#rooms">
+
+View Rooms
+
+</a>
+</div>
+</section>
+<!-- DESCRIPTION -->
+<section>
+<div class="container">
+<h2 class="section-title" data-en="About the Apartment" data-hu="Az apartmanról">
+
+About the Apartment
+
+</h2>
+<p data-en="Three shared rooms with seven beds in total. Utilities are included in the monthly rent." data-hu="Három szoba, összesen hét férőhellyel. A havi bérleti díj tartalmazza a rezsit." style="text-align:center;max-width:900px;margin:auto;">Three shared rooms with seven beds in total. Utilities are included in the monthly rent.</p>
+</div>
+</section>
+<!-- ROOMS: change each status using the examples below. -->
+<section id="rooms"><div class="container">
+<h2 class="section-title" data-en="Our Rooms" data-hu="Szobáink">Our Rooms</h2>
+<p class="room-intro" data-en="3 rooms · 7 beds in total" data-hu="3 szoba · összesen 7 férőhely">3 rooms · 7 beds in total</p>
+<div class="room-grid">
+<!-- Status examples: data-free="2" data-en="2 beds available" data-hu="2 szabad férőhely"; data-free="1" data-en="1 bed available" data-hu="1 szabad férőhely"; data-free="0" data-en="FULLY BOOKED" data-hu="TELJESEN FOGLALT". Also update the visible text. -->
+<article class="room-card" id="room-1">
+<div class="room-photo" data-en="Room photos coming soon" data-hu="Szobafotók hamarosan">Room photos coming soon</div>
+<div class="room-body">
+<h3 data-en="Room 1" data-hu="1. szoba">Room 1</h3>
+<p data-en="Twin room · 2 beds" data-hu="Kétágyas szoba · 2 férőhely">Twin room · 2 beds</p>
+<span class="room-status" data-en="Enquire for availability" data-free="unknown" data-hu="Érdeklődj a foglaltságról">Enquire for availability</span>
+<p class="room-price">370 € <span data-en="/ person / month" data-hu="/ fő / hó">/ person / month</span></p><p data-en="All utilities included" data-hu="A rezsit tartalmazza" style="color:#166534;font-weight:600">All utilities included</p>
+<a class="room-inquiry" data-en="Enquire about this room" data-hu="Érdeklődés a szobáról" href="https://wa.me/36705027030?text=Hello%2C%20I%20am%20interested%20in%20Room%201%20at%20Corvin%20k%C3%B6z%204." rel="noopener noreferrer" target="_blank">Enquire about this room</a>
+<span class="room-unavailable" data-en="Currently fully booked" data-hu="Jelenleg nem foglalható" hidden="">Currently fully booked</span>
+</div></article>
+<article class="room-card" id="room-2">
+<div class="room-photo" data-en="Room photos coming soon" data-hu="Szobafotók hamarosan">Room photos coming soon</div>
+<div class="room-body">
+<h3 data-en="Room 2" data-hu="2. szoba">Room 2</h3>
+<p data-en="Triple room · 3 beds" data-hu="Háromágyas szoba · 3 férőhely">Triple room · 3 beds</p>
+<span class="room-status" data-en="Enquire for availability" data-free="unknown" data-hu="Érdeklődj a foglaltságról">Enquire for availability</span>
+<p class="room-price">370 € <span data-en="/ person / month" data-hu="/ fő / hó">/ person / month</span></p><p data-en="All utilities included" data-hu="A rezsit tartalmazza" style="color:#166534;font-weight:600">All utilities included</p>
+<a class="room-inquiry" data-en="Enquire about this room" data-hu="Érdeklődés a szobáról" href="https://wa.me/36705027030?text=Hello%2C%20I%20am%20interested%20in%20Room%202%20at%20Corvin%20k%C3%B6z%204." rel="noopener noreferrer" target="_blank">Enquire about this room</a>
+<span class="room-unavailable" data-en="Currently fully booked" data-hu="Jelenleg nem foglalható" hidden="">Currently fully booked</span>
+</div></article>
+<article class="room-card" id="room-3">
+<div class="room-photo" data-en="Room photos coming soon" data-hu="Szobafotók hamarosan">Room photos coming soon</div>
+<div class="room-body">
+<h3 data-en="Room 3" data-hu="3. szoba">Room 3</h3>
+<p data-en="Twin room · 2 beds" data-hu="Kétágyas szoba · 2 férőhely">Twin room · 2 beds</p>
+<span class="room-status" data-en="Enquire for availability" data-free="unknown" data-hu="Érdeklődj a foglaltságról">Enquire for availability</span>
+<p class="room-price">400 € <span data-en="/ person / month" data-hu="/ fő / hó">/ person / month</span></p><p data-en="All utilities included" data-hu="A rezsit tartalmazza" style="color:#166534;font-weight:600">All utilities included</p>
+<a class="room-inquiry" data-en="Enquire about this room" data-hu="Érdeklődés a szobáról" href="https://wa.me/36705027030?text=Hello%2C%20I%20am%20interested%20in%20Room%203%20at%20Corvin%20k%C3%B6z%204." rel="noopener noreferrer" target="_blank">Enquire about this room</a>
+<span class="room-unavailable" data-en="Currently fully booked" data-hu="Jelenleg nem foglalható" hidden="">Currently fully booked</span>
+</div></article>
+
+</div></div></section>
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+<div class="container">
+<h2 class="section-title" data-en="Apartment Gallery" data-hu="Apartman galéria">
+
+            Apartment Gallery
+
+        </h2>
+<p class="gallery-text" data-en="Apartment photos coming soon." data-hu="Apartmanfotók hamarosan.">Apartment photos coming soon.</p>
+
+</div>
+</section>
+<!-- ================= FEATURES ================= -->
+
+<!-- PRICES -->
+<section>
+<div class="container">
+<h2 class="section-title" data-en="Prices" data-hu="Árak">
+
+Prices
+
+</h2>
+<div class="cards"><article class="card"><h3 data-en="Utilities" data-hu="Rezsi">Utilities</h3><p data-en="All utilities included" data-hu="A rezsit az ár tartalmazza">All utilities included</p></article><article class="card"><h3 data-en="Deposit" data-hu="Kaució">Deposit</h3><h2 data-en="2 months’ rent" data-hu="2 havi bérleti díj">2 months’ rent</h2></article></div>
+</div>
+</section>
+<!-- LOCATION -->
+<section id="location"><div class="container" style="text-align:center">
+<h2 class="section-title" data-en="Location" data-hu="Elhelyezkedés">Location</h2>
+<p style="margin-bottom:20px">Budapest, Corvin köz 4.</p>
+<iframe allowfullscreen="" height="420" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://maps.google.com/maps?q=Budapest%2C%20Corvin%20k%C3%B6z%204%2C%20Hungary&amp;z=16&amp;output=embed" style="border:0;border-radius:16px;display:block" title="Google Maps – Corvin köz 4" width="100%"></iframe>
+<p style="margin-top:24px"><a class="btn" data-en="Get directions" data-hu="Útvonaltervezés" href="https://www.google.com/maps/dir/?api=1&amp;destination=Budapest%2C%20Corvin%20k%C3%B6z%204%2C%20Hungary" rel="noopener noreferrer" target="_blank">Get directions</a></p>
+</div></section>
+<!-- CONTACT -->
+<section>
+<div class="container">
+<div class="contact-box">
+<h2 data-en="Contact information" data-hu="Kapcsolattartási adatok">
+
+Contact information
+
+</h2>
+<p>
+
+📞 +36 70 502 7030
+
+</p>
+<p>
+
+📧 studentresidences.budapest@gmail.com
+
+</p>
+<a class="btn" data-en="Send Email" data-hu="E-mail küldése" href="mailto:studentresidences.budapest@gmail.com">
+
+Send Email
+
+</a>
+</div>
+</div>
+</section>
+<footer>
+<div class="container">
+<p>
+
+© 2025 Student Residences Budapest
+
+</p>
+</div>
+</footer>
+<script src="script.js"></script><script src="corvin-availability.js" type="module"></script></body>
+</html>

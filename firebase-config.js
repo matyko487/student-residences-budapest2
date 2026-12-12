@@ -4,3 +4,5 @@ export const app = initializeApp({apiKey:'AIzaSyBpxQ-WgdQ-ZYbn-eLV0gAFqcZ34lZ5Nz
 export const roomDoc = doc(getFirestore(app),'apartments','nepszinhaz');
 
 export const jozsefDoc = doc(getFirestore(app),'apartments','jozsef37');
+
+export const corvinDoc = doc(getFirestore(app),'apartments','corvin4');
